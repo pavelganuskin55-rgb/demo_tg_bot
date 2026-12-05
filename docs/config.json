@@ -39,7 +39,7 @@
   "pickup_address": "ул. Цветочная, д. 12 (вход со стороны сквера)",
   "payment_info": "Оплата при получении (наличными или картой курьеру) либо по согласованию с флористом.",
   "payment_link": "",
-  "api_base_url": "",
+  "api_base_url": "https://bloomy-flower-bot.onrender.com",
   "manager_tg": "",
   "privacy_email": "hello@bloomy-flowers.ru",
   "pdn_retention_days": 90,
