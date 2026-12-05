@@ -1,0 +1,24 @@
+services:
+  bot:
+    build: .
+    container_name: momento_bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      # Именованные тома Docker — нет проблем с правами root при bind-mount на Linux!
+      - momento_data:/app/data
+      - momento_backups:/app/backups
+      - ./config.json:/app/config.json:ro
+      - ./catalog.json:/app/catalog.json:ro
+    ports:
+      - "127.0.0.1:8080:8080"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  momento_data:
+  momento_backups:

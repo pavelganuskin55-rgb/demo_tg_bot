@@ -1,0 +1,28 @@
+[Unit]
+Description=Moment Flo Telegram Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=momento
+Group=momento
+WorkingDirectory=/opt/momento
+ExecStart=/opt/momento/.venv/bin/python /opt/momento/bot.py
+Restart=always
+RestartSec=5
+TimeoutStopSec=15
+
+# Изоляция и защита прав (hardening)
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+ReadWritePaths=/opt/momento/data /opt/momento/backups
+
+[Install]
+WantedBy=multi-user.target

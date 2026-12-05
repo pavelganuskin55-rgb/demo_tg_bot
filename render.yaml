@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: bloomy-flower-bot
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    healthCheckPath: /health
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_CHAT_ID
+        sync: false
+      - key: ADMIN_USER_IDS
+        sync: false
+      - key: WEBAPP_URL
+        sync: false
+      - key: ASSORTMENT_CSV_URL
+        sync: false
+      - key: ORDERS_WEBHOOK_URL
+        sync: false
+      - key: ORDERS_WEBHOOK_SECRET
+        sync: false
+      - key: PYTHON_VERSION
+        value: 3.11.9

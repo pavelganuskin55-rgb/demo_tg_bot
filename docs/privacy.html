@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Политика конфиденциальности — BLOOMY</title>
+  <style>
+    :root { --bg: #FFF8F5; --card: #FFFFFF; --accent: #E84A6A; --text: #1F1926; --muted: #72677B; --border: rgba(232,74,106,0.16); }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif; line-height: 1.55; padding: 20px 16px 40px; }
+    .wrap { max-width: 640px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 24px; padding: 24px 20px; box-shadow: 0 8px 24px rgba(232,74,106,0.08); }
+    h1 { font-size: 20px; margin: 0 0 8px; color: var(--text); }
+    h2 { font-size: 15px; margin: 20px 0 6px; color: var(--accent); }
+    p, li { font-size: 13.5px; color: #3D3347; margin: 6px 0; }
+    ul { padding-left: 18px; }
+    .meta { font-size: 12px; color: var(--muted); margin-bottom: 16px; }
+    .back { display: inline-block; margin-top: 18px; padding: 10px 18px; border-radius: 999px; background: linear-gradient(135deg, #FF758F, #E84A6A); color: #FFF; font-size: 13px; font-weight: 700; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Политика обработки персональных данных</h1>
+    <div class="meta">Оператор: <strong id="p-legal">Студия флористики BLOOMY</strong> · Магазин: <strong id="p-shop">BLOOMY</strong></div>
+
+    <h2>1. Какие данные мы обрабатываем</h2>
+    <p>При оформлении заказа через Telegram Mini App мы запрашиваем только данные, необходимые для сборки и доставки букета:</p>
+    <ul>
+      <li>Имя и контактный номер телефона заказчика;</li>
+      <li>Адрес, дату и временной слот доставки (либо самовывоз);</li>
+      <li>Имя и телефон получателя, текст открытки (если указаны);</li>
+      <li>Технический Telegram User ID для уведомлений о статусе заказа и начисления бонусов.</li>
+    </ul>
+
+    <h2>2. Цели и сроки хранения (152-ФЗ)</h2>
+    <p>Данные используются исключительно для исполнения вашего заказа, связи флориста и курьера, а также учёта бонусов. Персональные данные в базе заказов автоматически обезличиваются через <strong id="p-days">90</strong> дней с момента оформления.</p>
+
+    <h2>3. Отзыв согласия и удаление данных</h2>
+    <p>Вы вправе в любой момент запросить удаление своих персональных данных, написав нам в чат бота или на электронную почту <strong id="p-email">hello@bloomy-flowers.ru</strong>.</p>
+
+    <a href="index.html" class="back">← Вернуться в магазин</a>
+  </div>
+  <script>
+    fetch('config.json').then(r => r.ok ? r.json() : null).then(cfg => {
+      if (!cfg) return;
+      if (cfg.shop_name) {
+        document.title = 'Политика конфиденциальности — ' + cfg.shop_name;
+        document.getElementById('p-shop').textContent = cfg.shop_name;
+      }
+      if (cfg.legal_entity) document.getElementById('p-legal').textContent = cfg.legal_entity;
+      if (cfg.privacy_email) document.getElementById('p-email').textContent = cfg.privacy_email;
+      if (cfg.pdn_retention_days) document.getElementById('p-days').textContent = String(cfg.pdn_retention_days);
+    }).catch(() => {});
+  </script>
+</body>
+</html>

@@ -1,0 +1,532 @@
+[
+  {
+    "id": "rose-101-red",
+    "category": "roses",
+    "occasion": "romantic",
+    "name": "101 премиальная красная роза",
+    "desc": "Роскошная охапка отборных эквадорских роз в воздушной матовой упаковке с алой лентой",
+    "price": 16900,
+    "img": "images/bouquets/rose-101-red.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "rose-51-red",
+    "category": "roses",
+    "occasion": "birthday",
+    "name": "51 бархатная красная роза",
+    "desc": "Объёмный классический букет из высоких роз сорта Explorer",
+    "price": 8900,
+    "img": "images/bouquets/rose-51-red.webp",
+    "in_stock": true
+  },
+  {
+    "id": "rose-25-red",
+    "category": "roses",
+    "occasion": "romantic",
+    "name": "25 красных роз Эквадор",
+    "desc": "Безупречная классика с крупным бутоном и атласной лентой",
+    "price": 4500,
+    "img": "images/bouquets/rose-25-red.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "rose-15-red",
+    "category": "roses",
+    "occasion": "justbecause",
+    "name": "15 алых роз комплимент",
+    "desc": "Стильный букет для свидания или приятного сюрприза без повода",
+    "price": 2900,
+    "img": "images/red25.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "rose-51-white",
+    "category": "roses",
+    "occasion": "birthday",
+    "name": "51 белая роза Мондиаль",
+    "desc": "Пышный белоснежный букет премиум-класса для особого события",
+    "price": 8900,
+    "img": "images/white51.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "rose-25-white",
+    "category": "roses",
+    "occasion": "thanks",
+    "name": "25 белых роз «Снежный шёлк»",
+    "desc": "Изящный монобукет в молочной дизайнерской упаковке",
+    "price": 4800,
+    "img": "images/bouquets/rose-25-white.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "rose-35-lavender",
+    "category": "roses",
+    "occasion": "romantic",
+    "name": "Лавандовые розы «Прованс»",
+    "desc": "35 сиреневых роз с воздушным облаком белой гипсофилы и шёлковой лентой",
+    "price": 6800,
+    "img": "images/bouquets/rose-35-lavender.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "rose-spray-peach",
+    "category": "roses",
+    "occasion": "justbecause",
+    "name": "Персиковые кустовые розы «Закат»",
+    "desc": "Тёплый микс кустовых и садовых роз нежно-персикового и розового оттенков",
+    "price": 5400,
+    "img": "images/bouquets/rose-spray-peach.png",
+    "in_stock": true
+  },
+  {
+    "id": "rose-rainbow-15",
+    "category": "roses",
+    "occasion": "birthday",
+    "name": "Яркий микс роз «Радуга»",
+    "desc": "Жизнерадостный букет из жёлтых, оранжевых, розовых и алых роз",
+    "price": 3600,
+    "img": "images/bouquets/rose-rainbow-15.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "rose-gothic-black",
+    "category": "roses",
+    "occasion": "romantic",
+    "name": "Чёрно-алые розы «Тёмная страсть»",
+    "desc": "Необычный контрастный букет с тёмными и алыми розами для смелых натур",
+    "price": 7400,
+    "img": "images/bouquets/rose-gothic-black.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "rose-lime-hydr",
+    "category": "roses",
+    "occasion": "thanks",
+    "name": "Розы и лаймовые гортензии «Свежесть»",
+    "desc": "Эффектный контраст розовых роз и сочной салатовой гортензии",
+    "price": 7200,
+    "img": "images/bouquets/rose-lime-hydr.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "peony-sakura",
+    "category": "peonies",
+    "occasion": "birthday",
+    "name": "Объёмный букет «Сакура»",
+    "desc": "Нежнейшие розовые пионы, кустовые розы и пышная гортензия — вау-эффект",
+    "price": 11500,
+    "img": "images/bouquets/peony-sakura.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "peony-white-15",
+    "category": "peonies",
+    "occasion": "romantic",
+    "name": "15 белых пионов с эвкалиптом",
+    "desc": "Ароматные сливочно-белые пионы в стильной крафтовой бумаге",
+    "price": 6900,
+    "img": "images/bouquets/peony-white-15.webp",
+    "in_stock": true
+  },
+  {
+    "id": "peony-white-25",
+    "category": "peonies",
+    "occasion": "birthday",
+    "name": "25 розовых садовых роз «Муза»",
+    "desc": "Роскошная охапка пудровых пионовидных садовых роз в белоснежной упаковке",
+    "price": 10900,
+    "img": "images/bouquets/peony-white-25.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "peony-mix-15",
+    "category": "peonies",
+    "occasion": "birthday",
+    "name": "Нежный пионовидный микс (15 шт)",
+    "desc": "Кремовые и пудровые пионовидные розы с ароматным эвкалиптом",
+    "price": 5200,
+    "img": "images/peony15.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "peony-mix-25",
+    "category": "peonies",
+    "occasion": "romantic",
+    "name": "25 пионовидных роз в шёлке",
+    "desc": "Пышный ароматный букет пастельных оттенков в нежной упаковке",
+    "price": 7800,
+    "img": "images/bouquets/peony-mix-25.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "ranunculus-coral",
+    "category": "peonies",
+    "occasion": "justbecause",
+    "name": "Коралловые ранункулюсы «Рассвет»",
+    "desc": "Сочные персиковые и коралловые ранункулюсы — нежный весенний акцент",
+    "price": 5800,
+    "img": "images/bouquets/ranunculus-coral.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "ranunculus-xl",
+    "category": "peonies",
+    "occasion": "birthday",
+    "name": "Ранункулюсы XL «Солнечный персик»",
+    "desc": "Двойной объём отборных коралловых и персиковых ранункулюсов",
+    "price": 8600,
+    "img": "images/bouquets/ranunculus-xl.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "tulips-pink-15",
+    "category": "peonies",
+    "occasion": "justbecause",
+    "name": "Розовые тюльпаны «Весенний шёлк»",
+    "desc": "15 хрустящих бело-розовых тюльпанов в стильном матовом оформлении",
+    "price": 2900,
+    "img": "images/bouquets/tulips-pink-15.png",
+    "in_stock": true
+  },
+  {
+    "id": "tulips-pink-31",
+    "category": "peonies",
+    "occasion": "birthday",
+    "name": "31 пастельный тюльпан «Весна»",
+    "desc": "Нежный микс кремовых, сиреневых и коралловых голландских тюльпанов",
+    "price": 5100,
+    "img": "https://www.thompson-morgan.com/product_images/100/TULI_PASTELBOU_R77130.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "tulips-yellow-15",
+    "category": "peonies",
+    "occasion": "thanks",
+    "name": "Жёлтые тюльпаны «Солнечный лучик»",
+    "desc": "Яркие жёлтые тюльпаны с атласной лентой — заряд весеннего настроения",
+    "price": 2800,
+    "img": "images/bouquets/tulips-yellow-15.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "tulips-yellow-25",
+    "category": "peonies",
+    "occasion": "birthday",
+    "name": "Оранжевые тюльпаны с ромашками",
+    "desc": "Сочный весенний букет из ярких оранжевых тюльпанов и нежных полевых ромашек",
+    "price": 4300,
+    "img": "images/bouquets/tulips-yellow-25.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "box-charm",
+    "category": "boxes",
+    "occasion": "birthday",
+    "name": "Шляпная коробка «Шарм»",
+    "desc": "Кремовые и пудровые пионы с розами в стильной коробке — ваза не понадобится",
+    "price": 8400,
+    "img": "images/bouquets/box-charm.webp",
+    "in_stock": true
+  },
+  {
+    "id": "box-hydrangea",
+    "category": "boxes",
+    "occasion": "thanks",
+    "name": "Коробка «Белое облако»",
+    "desc": "Пышная белая гортензия и пастельные розы в элегантной подарочной коробке",
+    "price": 7900,
+    "img": "images/bouquets/box-hydrangea.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "box-heart-60",
+    "category": "boxes",
+    "occasion": "romantic",
+    "name": "Коробка-сердце «60 алых роз»",
+    "desc": "Эффектная бархатная коробка в форме сердца, полная свежих красных роз",
+    "price": 12900,
+    "img": "images/bouquets/box-heart-60.webp",
+    "in_stock": true
+  },
+  {
+    "id": "box-heart-mini",
+    "category": "boxes",
+    "occasion": "romantic",
+    "name": "Коробка-сердце «Нежные розы»",
+    "desc": "Элегантная белая коробка-сердце, наполненная пудрово-розовыми розами",
+    "price": 6200,
+    "img": "images/bouquets/box-heart-mini.png",
+    "in_stock": true
+  },
+  {
+    "id": "box-peach-luxe",
+    "category": "boxes",
+    "occasion": "birthday",
+    "name": "Шляпная коробка «Персиковый сад»",
+    "desc": "Огромная дизайнерская коробка с садовыми розами, ранункулюсами и зеленью",
+    "price": 13500,
+    "img": "images/bouquets/box-peach-luxe.jpeg",
+    "in_stock": true
+  },
+  {
+    "id": "basket-peony-grand",
+    "category": "boxes",
+    "occasion": "birthday",
+    "name": "Плетёная корзина «Королевский сад»",
+    "desc": "Грандиозная корзина с пионами, кустовыми и пионовидными розами",
+    "price": 15900,
+    "img": "images/bouquets/basket-peony-grand.webp",
+    "in_stock": true
+  },
+  {
+    "id": "basket-peony-m",
+    "category": "boxes",
+    "occasion": "thanks",
+    "name": "Корзина с пионами «Уют»",
+    "desc": "Нежная плетёная корзина пастельных оттенков — идеально на юбилей или маме",
+    "price": 9800,
+    "img": "images/bouquets/basket-peony-m.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "box-blue-vase",
+    "category": "boxes",
+    "occasion": "justbecause",
+    "name": "Композиция «Небесная гортензия» в вазе",
+    "desc": "Голубая гортензия, белые розы, эустома и ромашки в стеклянной вазе",
+    "price": 6700,
+    "img": "images/bouquets/box-blue-vase.webp",
+    "in_stock": true
+  },
+  {
+    "id": "box-gerbera-vase",
+    "category": "boxes",
+    "occasion": "justbecause",
+    "name": "Яркие герберы в вазе «Настроение»",
+    "desc": "Солнечный микс жёлтых, фуксиевых и оранжевых гербер с эвкалиптом",
+    "price": 4100,
+    "img": "images/bouquets/box-gerbera-vase.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "author-hydrangea",
+    "category": "designer",
+    "occasion": "apology",
+    "name": "Авторский с белой гортензией",
+    "desc": "Воздушная белая гортензия, кустовые розы и свежий эвкалипт",
+    "price": 6400,
+    "img": "images/author.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "author-compliment",
+    "category": "designer",
+    "occasion": "justbecause",
+    "name": "Комплимент флориста дня",
+    "desc": "Лёгкий авторский букет из самой свежей утренней поставки",
+    "price": 2700,
+    "img": "images/bouquets/author-compliment.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "sunflower-summer",
+    "category": "designer",
+    "occasion": "thanks",
+    "name": "Солнечный букет «Луч лета»",
+    "desc": "Яркие подсолнухи, солидаго и ароматный эвкалипт в крафтовой упаковке",
+    "price": 3900,
+    "img": "images/bouquets/sunflower-summer.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "gypsophila-zephyr",
+    "category": "designer",
+    "occasion": "apology",
+    "name": "Облако гипсофилы «Зефир»",
+    "desc": "Нежнейший пудрово-розовый букет из гипсофилы — стоит свежим неделями",
+    "price": 3200,
+    "img": "images/bouquets/gypsophila-zephyr.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "calla-elegant",
+    "category": "designer",
+    "occasion": "romantic",
+    "name": "Белые каллы «Элегант»",
+    "desc": "Изысканные белые каллы с воздушной гипсофилой и шёлковой лентой",
+    "price": 5400,
+    "img": "images/bouquets/calla-elegant.png",
+    "in_stock": true
+  },
+  {
+    "id": "orchid-white",
+    "category": "designer",
+    "occasion": "romantic",
+    "name": "Каскад белых орхидей «Люкс»",
+    "desc": "Благородные белые орхидеи фаленопсис в облаке гипсофилы",
+    "price": 9200,
+    "img": "images/bouquets/orchid-white.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "lily-pink-roses",
+    "category": "designer",
+    "occasion": "birthday",
+    "name": "Королевские лилии и розы «Аромат»",
+    "desc": "Восточные розовые лилии с яркими розами в стильной композиции",
+    "price": 5600,
+    "img": "images/bouquets/lily-pink-roses.png",
+    "in_stock": true
+  },
+  {
+    "id": "iris-blue-25",
+    "category": "designer",
+    "occasion": "thanks",
+    "name": "25 синих ирисов «Весенний ветер»",
+    "desc": "Насыщенные ультрамариновые ирисы — стильный, свежий и небанальный букет",
+    "price": 3500,
+    "img": "images/bouquets/iris-blue-25.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "chrysanthemum-pastel",
+    "category": "designer",
+    "occasion": "birthday",
+    "name": "Пышные хризантемы «Зефирный сад»",
+    "desc": "Стойкий объёмный букет из кремовых и розовых хризантем и диантусов",
+    "price": 4600,
+    "img": "images/bouquets/chrysanthemum-pastel.jpeg",
+    "in_stock": true
+  },
+  {
+    "id": "eustoma-pastel",
+    "category": "designer",
+    "occasion": "apology",
+    "name": "Воздушная эустома «Невесомость»",
+    "desc": "Пышная охапка бело-розовых лизиантусов — нежность в каждом лепестке",
+    "price": 5900,
+    "img": "images/bouquets/eustoma-pastel.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "dried-lavender",
+    "category": "designer",
+    "occasion": "thanks",
+    "name": "Сухоцветы «Лавандовый бохо»",
+    "desc": "Стабилизированные розы, лаванда и пампасная трава — радует годами",
+    "price": 4400,
+    "img": "images/bouquets/dried-lavender.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "protea-jungle",
+    "category": "designer",
+    "occasion": "birthday",
+    "name": "Экзотика «Джунгли с протеей»",
+    "desc": "Королевская протея, геликония, стрелиция и яркие ягоды гиперикума",
+    "price": 8900,
+    "img": "images/bouquets/protea-jungle.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "chamomile-wild",
+    "category": "designer",
+    "occasion": "justbecause",
+    "name": "Полевые ромашки «Летний луг»",
+    "desc": "Искренний букет из крупных садовых ромашек, танацетума и гипсофилы",
+    "price": 3100,
+    "img": "https://www.bloomsflowers.co.uk/Websites/746/images/product/1868203202large.jpg?ver=8",
+    "in_stock": true
+  },
+  {
+    "id": "alstroemeria-mix",
+    "category": "designer",
+    "occasion": "justbecause",
+    "name": "Яркие альстромерии «Карнавал»",
+    "desc": "Стойкий разноцветный букет альстромерий — стоит в вазе до 2 недель",
+    "price": 3300,
+    "img": "images/bouquets/alstroemeria-mix.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "freesia-spring",
+    "category": "designer",
+    "occasion": "thanks",
+    "name": "Ароматные фрезии «Весенний бриз»",
+    "desc": "Душистые разноцветные фрезии с зеленью в крафтовой упаковке",
+    "price": 4200,
+    "img": "images/bouquets/freesia-spring.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "anemone-noir",
+    "category": "designer",
+    "occasion": "romantic",
+    "name": "Белые анемоны «Французский шик»",
+    "desc": "Графичные белые анемоны с тёмной сердцевиной, ранункулюсами и эвкалиптом",
+    "price": 6500,
+    "img": "images/bouquets/anemone-noir.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "dahlia-burgundy",
+    "category": "designer",
+    "occasion": "birthday",
+    "name": "Бордовые георгины «Бархат»",
+    "desc": "Глубокий винный оттенок пышных георгинов — благородный осенний акцент",
+    "price": 5300,
+    "img": "images/bouquets/dahlia-burgundy.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "mimosa-spring",
+    "category": "designer",
+    "occasion": "justbecause",
+    "name": "Солнечная мимоза с белыми розами",
+    "desc": "Пушистая жёлтая мимоза, белые розы и нежная зелень — аромат весны",
+    "price": 4700,
+    "img": "images/bouquets/mimosa-spring.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "lilac-garden",
+    "category": "designer",
+    "occasion": "thanks",
+    "name": "Душистая сирень «Майский сад»",
+    "desc": "Пышные ветви белой и фиолетовой сирени с неповторимым ароматом",
+    "price": 4900,
+    "img": "images/bouquets/lilac-garden.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "addon-card",
+    "category": "addon",
+    "occasion": "all",
+    "name": "Открытка с подписью от руки",
+    "desc": "Плотный хлопок с каллиграфической подписью вашего текста",
+    "price": 150,
+    "img": "images/bouquets/addon-card.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "addon-vase",
+    "category": "addon",
+    "occasion": "all",
+    "name": "Стеклянная ваза",
+    "desc": "Универсальная прозрачная цилиндрическая ваза под букет",
+    "price": 900,
+    "img": "images/bouquets/addon-vase.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "addon-sweets",
+    "category": "addon",
+    "occasion": "all",
+    "name": "Конфеты ручной работы (120 г)",
+    "desc": "Ассорти бельгийского шоколада в подарочной коробочке",
+    "price": 650,
+    "img": "images/bouquets/addon-sweets.jpg",
+    "in_stock": true
+  }
+]

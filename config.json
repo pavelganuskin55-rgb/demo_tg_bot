@@ -1,0 +1,90 @@
+{
+  "shop_name": "BLOOMY",
+  "shop_tagline": "Свежие букеты с доставкой",
+  "legal_entity": "Студия флористики BLOOMY",
+  "city": "Москва",
+  "timezone": "Europe/Moscow",
+  "work_hours_start": "09:00",
+  "work_hours_end": "22:00",
+  "delivery_time_text": "от 60 минут",
+  "delivery_fee": 450,
+  "free_delivery_from": 5000,
+  "delivery_zones": [
+    {
+      "id": "center",
+      "label": "Центр (в пределах Садового)",
+      "fee": 350,
+      "free_from": 4500
+    },
+    {
+      "id": "city",
+      "label": "По городу (в пределах МКАД)",
+      "fee": 450,
+      "free_from": 5500
+    },
+    {
+      "id": "suburb",
+      "label": "Пригород / за МКАД",
+      "fee": 750,
+      "free_from": 8000
+    }
+  ],
+  "default_promos": [
+    {
+      "code": "FIRST10",
+      "discount_percent": 10,
+      "max_uses": 500
+    }
+  ],
+  "pickup_address": "ул. Цветочная, д. 12 (вход со стороны сквера)",
+  "payment_info": "Оплата при получении (наличными или картой курьеру) либо по согласованию с флористом.",
+  "payment_link": "",
+  "api_base_url": "",
+  "manager_tg": "",
+  "privacy_email": "hello@bloomy-flowers.ru",
+  "pdn_retention_days": 90,
+  "sheet_csv_url": "",
+  "max_order_total": 100000,
+  "max_total_roses": 301,
+  "max_item_qty": 10,
+  "max_cart_positions": 20,
+  "theme": {
+    "bg_main": "#FFF8F5",
+    "bg_card": "#FFFFFF",
+    "accent": "#E84A6A",
+    "accent_light": "#FF758F"
+  },
+  "rate_limits": {
+    "orders_per_hour": 8,
+    "order_cooldown_sec": 60,
+    "questions_per_hour": 30
+  },
+  "custom_roses": [
+    {
+      "key": "красные розы",
+      "label": "Красные розы",
+      "short": "Красные",
+      "price": 180
+    },
+    {
+      "key": "белые и кремовые",
+      "label": "Белые и кремовые",
+      "short": "Белые",
+      "price": 190
+    },
+    {
+      "key": "пионовидные",
+      "label": "Пионовидные",
+      "short": "Пионовидные",
+      "price": 260
+    }
+  ],
+  "time_slots": [
+    "09:00–12:00",
+    "12:00–15:00",
+    "15:00–18:00",
+    "18:00–22:00"
+  ],
+  "max_orders_per_slot": 12,
+  "holiday_mode": false
+}
